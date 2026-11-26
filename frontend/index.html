@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b35">
+  <meta name="description" content="Discover thoughtfully selected stays, compare transparent prices and book your next getaway with StayEase.">
+  <title>StayEase — Find a place to feel at home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#explore" onclick="go('explore');return false" aria-label="StayEase home"><span class="logo-mark">S</span><span>stay<span class="logo-light">ease</span></span></a>
+    <nav aria-label="Main navigation">
+      <button data-v="explore" class="on">Explore</button>
+      <button data-v="trips">My Trips</button>
+      <button data-v="host">Become a host</button>
+      <button id="authBtn" class="cta">Log in</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="explore" class="on">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT STAY STARTS HERE</span>
+          <h1>Find your place.<br><em>Make it memorable.</em></h1>
+          <p>Thoughtful stays, transparent prices and more room for the moments that matter.</p>
+        </div>
+        <form id="fSearch" class="search-panel">
+          <label class="search-field destination"><span class="field-icon">⌖</span><span class="field-content"><span class="field-label">DESTINATION</span><input name="city" placeholder="Where are you going?" aria-label="Destination"></span></label>
+          <label class="search-field"><span class="field-content"><span class="field-label">CHECK IN</span><input name="from" type="date" aria-label="Check-in date"></span></label>
+          <label class="search-field"><span class="field-content"><span class="field-label">CHECK OUT</span><input name="to" type="date" aria-label="Check-out date"></span></label>
+          <label class="search-field guests-field"><span class="field-content"><span class="field-label">GUESTS</span><input name="guests" type="number" min="1" value="1" aria-label="Number of guests"></span></label>
+          <button class="btn search-btn" type="submit"><span>Search stays</span><span aria-hidden="true">→</span></button>
+        </form>
+        <div class="hero-note"><span>✦</span> Good stays. Good days. Better memories.</div>
+      </div>
+
+      <div class="section-heading">
+        <div><span class="eyebrow dark">CURATED FOR YOUR COMFORT</span><h2>Explore stays</h2><p>Find a space that feels just right.</p></div>
+        <div class="filters" aria-label="Property filters">
+          <select id="type" aria-label="Stay type"><option value="">All stay types</option><option>Room</option><option>Apartment</option><option>Villa</option><option>Hostel</option></select>
+          <input id="max" type="number" min="1" placeholder="Max ₹ / night" aria-label="Maximum price per night">
+          <select id="sort" aria-label="Sort properties"><option value="">Top rated</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option></select>
+        </div>
+      </div>
+      <div id="grid" class="grid" aria-live="polite"><div class="loading-state">Finding lovely places to stay…</div></div>
+      <div class="trust-strip"><div><span>✓</span><b>Transparent pricing</b><small>Know what you pay</small></div><div><span>⌂</span><b>Stays for every trip</b><small>From rooms to villas</small></div><div><span>♡</span><b>Made for memories</b><small>Travel at your pace</small></div></div>
+    </section>
+    <section id="trips"></section>
+    <section id="host"></section>
+  </main>
+  <footer class="site-footer"><a class="logo footer-logo" href="#explore" onclick="go('explore');return false"><span class="logo-mark">S</span><span>stay<span class="logo-light">ease</span></span></a><span>Find your place. Make it memorable.</span><span>© 2026 StayEase</span></footer>
+
+  <div id="modal" role="dialog" aria-modal="true" aria-label="StayEase dialog"><div class="box" id="mbox"></div></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Java compiled files
+backend/out/
+*.class
+
+# Logs and database backups
+*.log
+*.sql.bak
+*.dump
+*.bak
+
+# IDE files
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
